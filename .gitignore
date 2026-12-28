@@ -1,0 +1,11 @@
+build/
+build-*/
+cmake-build-*/
+out/
+tools/dump/
+.vs/
+.idea/
+*.user
+*.mp4
+!tests/golden/*.mp4
+.box-agent/
